@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">yuhan&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 3762, Total Commits  (last year) : 2277, Total PRs: 304, Total Issues: 60, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 3763, Total Commits  (last year) : 2277, Total PRs: 304, Total Issues: 60, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.61666596159998;
+        stroke-dashoffset: 12.616377778232343;
       }
     }
   
